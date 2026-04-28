@@ -56,6 +56,7 @@
 - [Tenderly](https://dashboard.tenderly.co/)
 - [Tutela](https://tutela.xyz/)
 - [Trident](https://github.com/Ackee-Blockchain/trident)
+- [ContractScan](https://dutchaiagency.github.io/contractscan-api/) - Free browser-based smart contract scanner: proxy detection, rug-pull analysis, DEX liquidity checks, Sourcify source verification. Supports Ethereum, Base, Arbitrum, Polygon, BSC, Optimism.
 
 ## Audit reports
 
